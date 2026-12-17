@@ -14,6 +14,7 @@ The repo has two independent build roots that share `common/`:
 
 # 26.x (needs JDK 25)
 ./v26/gradlew -p v26 build
+# full 26.x matrix (20 jars; includes beta loaders)
 ./scripts/local/build-26-matrix.ps1 -Clean -ContinueOnError
 ```
 

@@ -13,11 +13,13 @@ Only officially published loader x Minecraft combinations are shipped.
 | Minecraft | Fabric | Quilt | Forge | NeoForge |
 |---|---:|---:|---:|---:|
 | 1.21 - 1.21.11 | yes | yes | yes (Forge did not publish 1.21.2) | yes |
-| 26.1 | yes | no (no official Quilt 26.x) | yes | no (beta-only) |
-| 26.1.1 | yes | no | yes | no (beta-only) |
-| 26.1.2 | yes | no | yes | yes |
-| 26.2 | yes | no | yes | yes |
-| 26.3 | yes | no | yes | yes |
+| 26.1 | yes | yes (beta loader) | yes | yes (beta loader) |
+| 26.1.1 | yes | yes (beta loader) | yes | yes (beta loader) |
+| 26.1.2 | yes | yes (beta loader) | yes | yes |
+| 26.2 | yes | yes (beta loader) | yes | yes |
+| 26.3 | yes | yes (beta loader) | yes | yes |
+
+Quilt 26.x uses Loader `0.31.0-beta.6` with Fabric API; QSL/QFAPI were retired for 26.1. NeoForge 26.1 and 26.1.1 use official beta loader builds.
 
 ## Pages
 

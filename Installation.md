@@ -7,7 +7,7 @@
 | Loader | Dependency |
 |---|---|
 | Fabric | [Fabric API](https://modrinth.com/mod/fabric-api) (required) |
-| Quilt | Quilted Fabric API / Fabric API (required) |
+| Quilt | Fabric API (required; QSL/QFAPI retired for 26.x) |
 | Forge | none |
 | NeoForge | none |
 
