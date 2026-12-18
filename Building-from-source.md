@@ -3,7 +3,7 @@
 The repo has two independent build roots that share `common/`:
 
 - **1.21.x** (root, Gradle 9.5.1, Java 21, Architectury Loom): Minecraft 1.21-1.21.11
-- **26.x** (`v26/`, Gradle 9.7.0, Java 25, unobfuscated): Minecraft 26.1-26.3
+- **26.x** (`v26/`, Gradle 9.8.2, Java 25, unobfuscated): Minecraft 26.1-26.4
 
 ```powershell
 # 1.21.x

@@ -18,8 +18,9 @@ Only officially published loader x Minecraft combinations are shipped.
 | 26.1.2 | yes | yes (beta loader) | yes | yes |
 | 26.2 | yes | yes (beta loader) | yes | yes |
 | 26.3 | yes | yes (beta loader) | yes | yes |
+| 26.4 | yes | yes (beta loader) | yes | yes (beta loader) |
 
-Quilt 26.x uses Loader `0.31.0-beta.6` with Fabric API; QSL/QFAPI were retired for 26.1. NeoForge 26.1 and 26.1.1 use official beta loader builds.
+Quilt 26.x uses Loader `0.31.0-beta.6` with Fabric API; QSL/QFAPI were retired for 26.1. NeoForge 26.1, 26.1.1 and 26.4 use official beta loader builds.
 
 ## Pages
 
